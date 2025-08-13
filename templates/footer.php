@@ -2,8 +2,11 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-logo">
-                    <h2><?php echo substr($site_info['name'], 0, 4); ?><span><?php echo substr($site_info['name'], 4); ?></span></h2>
+                <div class="footer-logo logo ">
+                    <a href="/">
+                        <img src="<?php echo $site_info['logo'];?>" alt="">
+                        <?php //echo substr($site_info['name'], 0, 4); ?><span><?php // echo substr($site_info['name'], 4); ?></span>
+                    </a>
                     <p>Создаём будущее в коде.</p>
                 </div>
                 <div class="footer-links">

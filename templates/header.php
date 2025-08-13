@@ -14,7 +14,8 @@
         <div class="container">
             <div class="logo">
                 <a href="<?php echo $config['base_url']?>">
-                    <?php echo substr($site_info['name'], 0, 4); ?><span><?php echo substr($site_info['name'], 4); ?></span>
+                    <img src="<?php echo $site_info['logo']?>" alt="">
+                    <?php // echo substr($site_info['name'], 0, 4); ?><span><?php// echo substr($site_info['name'], 4); ?></span>
                 </a>
             </div>
             <nav class="nav">

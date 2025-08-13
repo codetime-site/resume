@@ -1,0 +1,127 @@
+User-agent: *
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /index.php
+Allow: /privacy.php
+
+# Запрещаем индексацию служебных директорий
+Disallow: /includes/
+Disallow: /templates/
+
+# Запрещаем индексацию служебных файлов
+Disallow: /.htaccess
+Disallow: /*.json$
+Disallow: /*.log$
+Disallow: /*.sql$
+Disallow: /*.txt$
+Disallow: /*.ini$
+Disallow: /*.htpasswd$
+
+# Запрещаем индексацию страниц с параметрами
+Disallow: /*?*
+
+# Запрещаем индексацию страниц ошибок
+Disallow: /404.php
+Disallow: /403.php
+Disallow: /500.php
+
+# Указываем расположение карты сайта
+Sitemap: https://codetime.ru/sitemap.xml
+
+# Параметры для Яндекс.Бота
+User-agent: Yandex
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /index.php
+Allow: /privacy.php
+Disallow: /includes/
+Disallow: /templates/
+Disallow: /*.json$
+Disallow: /*.log$
+Disallow: /*.sql$
+Disallow: /*.txt$
+Disallow: /*.ini$
+Disallow: /*.htpasswd$
+Disallow: /*?*
+Disallow: /404.php
+Disallow: /403.php
+Disallow: /500.php
+
+# Указываем главное зеркало сайта для Яндекса
+Host: codetime.ru
+
+# Параметры для Google-бота
+User-agent: Googlebot
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /index.php
+Allow: /privacy.php
+Disallow: /includes/
+Disallow: /templates/
+Disallow: /*.json$
+Disallow: /*.log$
+Disallow: /*.sql$
+Disallow: /*.txt$
+Disallow: /*.ini$
+Disallow: /*.htpasswd$
+Disallow: /*?*
+Disallow: /404.php
+Disallow: /403.php
+Disallow: /500.php
+
+# Параметры для Bing-бота
+User-agent: Bingbot
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /index.php
+Allow: /privacy.php
+Disallow: /includes/
+Disallow: /templates/
+Disallow: /*.json$
+Disallow: /*.log$
+Disallow: /*.sql$
+Disallow: /*.txt$
+Disallow: /*.ini$
+Disallow: /*.htpasswd$
+Disallow: /*?*
+Disallow: /404.php
+Disallow: /403.php
+Disallow: /500.php
+
+# Параметры для Mail.Ru бота
+User-agent: Mail.Ru
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /index.php
+Allow: /privacy.php
+Disallow: /includes/
+Disallow: /templates/
+Disallow: /*.json$
+Disallow: /*.log$
+Disallow: /*.sql$
+Disallow: /*.txt$
+Disallow: /*.ini$
+Disallow: /*.htpasswd$
+Disallow: /*?*
+Disallow: /404.php
+Disallow: /403.php
+Disallow: /500.php
+
+# Запрещаем индексацию для архивных ботов
+User-agent: ia_archiver
+Disallow: /
+
+# Запрещаем индексацию для ботов соцсетей
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+# Параметры для скорости индексации
+Crawl-delay: 3

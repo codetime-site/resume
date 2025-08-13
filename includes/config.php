@@ -9,9 +9,10 @@ $site_info = [
     'logo'=>'assets/img/logo1.png',
     'title' => 'CodeTime - Разработка, которая работает',
     'description' => 'Мы — команда профессионалов, которая превращает ваши идеи в надёжные и функциональные веб-сайты и приложения.',
-    'email' => 'info@codetime.ru',
-    'phone' => '+7 (495) 123-45-67',
-    'address' => 'г. Москва, ул. Технологическая, 42, офис 301',
+    'email' => 'mail@codetime.ru',
+    'phone' => '+7 (995) 285-25-69',
+    'address' => 'г. Москва. улица Кедрова, 14к3',
+    'address_link' => 'https://yandex.com/maps/-/CHhprDkS',
     'copyright' => '&copy; 2025 CodeTime. Все права защищены.'
 ];
 
@@ -182,8 +183,8 @@ $social_links = [
     ['icon' => 'fab fa-facebook-f', 'url' => '#'],
     ['icon' => 'fab fa-twitter', 'url' => '#'],
     ['icon' => 'fab fa-instagram', 'url' => '#'],
-    ['icon' => 'fab fa-linkedin-in', 'url' => '#'],
-    ['icon' => 'fab fa-telegram', 'url' => '#']
+    ['icon' => 'fab fa-whatsapp', 'url' => 'https://api.whatsapp.com/send/?phone=%2B79952852569&text&type=phone_number&app_absent=0'],
+    ['icon' => 'fab fa-telegram', 'url' => 'https://t.me/codetime_site']
 ];
 
 // Функции

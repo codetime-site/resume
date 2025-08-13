@@ -8,7 +8,7 @@
         
         <?php
         // Обработка формы
-        $form_result = process_contact_form();
+        $form_result = process_contact_form();  
         if ($form_result) {
             $class = $form_result['success'] ? 'success' : 'error';
             echo '<div class="form-message ' . $class . '">' . $form_result['message'] . '</div>';
@@ -40,7 +40,7 @@
                     </div>
                     <div class="info-content">
                         <h3>Адрес</h3>
-                        <p><?php echo $site_info['address']; ?></p>
+                        <a href="https://yandex.com/maps/-/CHhprDkS" target="_blank"><?php echo $site_info['address']; ?></a>
                     </div>
                 </div>
                 <div class="info-item">
@@ -49,7 +49,9 @@
                     </div>
                     <div class="info-content">
                         <h3>Email</h3>
-                        <p><?php echo $site_info['email']; ?></p>
+                            <a href="mailto:<?php echo $site_info['email']; ?>" target="_blank">
+                                <?php echo $site_info['email']; ?>
+                            </a>
                     </div>
                 </div>
                 <div class="info-item">
@@ -58,7 +60,9 @@
                     </div>
                     <div class="info-content">
                         <h3>Телефон</h3>
-                        <p><?php echo $site_info['phone']; ?></p>
+                            <a href="tel:<?php echo $site_info['phone']; ?>">
+                                <?php echo $site_info['phone']; ?>
+                            </a>
                     </div>
                 </div>
                 <div class="social-links">
